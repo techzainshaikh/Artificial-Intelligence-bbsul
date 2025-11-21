@@ -1,0 +1,8 @@
+tensorflow
+librosa
+soundfile
+scikit-learn
+pulp
+matplotlib
+pandas
+numpy
